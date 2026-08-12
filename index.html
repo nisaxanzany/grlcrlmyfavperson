@@ -1,0 +1,2130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>For My Bbee — Nisa ♡ Gregorius Alvaro</title>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Pacifico&display=swap');
+
+    :root {
+      --pink: #ff5f9e;
+      --pink-soft: #ffd6e7;
+      --rose: #ff8fbd;
+      --purple: #9b7cff;
+      --dark: #351b2b;
+      --cream: #fff8fb;
+      --white: #ffffff;
+      --shadow: 0 20px 60px rgba(80, 25, 55, .15);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background:
+        radial-gradient(circle at 10% 10%, #ffe3ef 0, transparent 28%),
+        radial-gradient(circle at 90% 20%, #e9e0ff 0, transparent 30%),
+        linear-gradient(135deg, #fff8fb, #fff0f7);
+      color: var(--dark);
+      overflow-x: hidden;
+    }
+
+    button,
+    input {
+      font: inherit;
+    }
+
+    /* =========================
+       FLOATING DECORATION
+    ========================== */
+
+    .floating {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+    }
+
+    .heart {
+      position: absolute;
+      color: rgba(255, 95, 158, .25);
+      animation: floatUp linear infinite;
+      user-select: none;
+    }
+
+    .heart:nth-child(1) {
+      left: 5%;
+      bottom: -50px;
+      font-size: 28px;
+      animation-duration: 11s;
+    }
+
+    .heart:nth-child(2) {
+      left: 20%;
+      bottom: -60px;
+      font-size: 20px;
+      animation-duration: 15s;
+      animation-delay: 2s;
+    }
+
+    .heart:nth-child(3) {
+      left: 43%;
+      bottom: -70px;
+      font-size: 35px;
+      animation-duration: 13s;
+      animation-delay: 4s;
+    }
+
+    .heart:nth-child(4) {
+      left: 70%;
+      bottom: -50px;
+      font-size: 25px;
+      animation-duration: 17s;
+      animation-delay: 1s;
+    }
+
+    .heart:nth-child(5) {
+      left: 90%;
+      bottom: -70px;
+      font-size: 40px;
+      animation-duration: 12s;
+      animation-delay: 5s;
+    }
+
+    @keyframes floatUp {
+      0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+      }
+      15% {
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+
+    /* =========================
+       OPENING
+    ========================== */
+
+    #opening {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 25px;
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background:
+        radial-gradient(circle at 20% 20%, #ffd9e9, transparent 35%),
+        radial-gradient(circle at 80% 80%, #dcd1ff, transparent 35%),
+        linear-gradient(135deg, #fff7fb, #ffeef6);
+      transition: .8s ease;
+    }
+
+    #opening.hidden {
+      opacity: 0;
+      pointer-events: none;
+      transform: scale(1.05);
+    }
+
+    .opening-card {
+      width: min(650px, 100%);
+      background: rgba(255,255,255,.78);
+      backdrop-filter: blur(20px);
+      border: 1px solid rgba(255,255,255,.9);
+      border-radius: 35px;
+      padding: 50px 35px;
+      text-align: center;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .opening-card::before {
+      content: "♡";
+      position: absolute;
+      font-size: 250px;
+      color: rgba(255,95,158,.05);
+      right: -50px;
+      top: -80px;
+    }
+
+    .mini {
+      color: var(--pink);
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      font-size: 12px;
+      margin-bottom: 18px;
+    }
+
+    .opening-card h1 {
+      font-family: 'Pacifico', cursive;
+      font-size: clamp(42px, 8vw, 75px);
+      color: var(--pink);
+      line-height: 1.1;
+      margin-bottom: 15px;
+    }
+
+    .opening-card h2 {
+      font-size: clamp(20px, 4vw, 30px);
+      margin-bottom: 20px;
+    }
+
+    .opening-card p {
+      line-height: 1.8;
+      color: #704d60;
+      margin-bottom: 25px;
+    }
+
+    .date-box {
+      background: linear-gradient(135deg, #fff, #fff1f7);
+      border-radius: 20px;
+      padding: 18px;
+      margin: 25px auto;
+      max-width: 400px;
+      border: 2px dashed #ffb4d0;
+    }
+
+    .date-box strong {
+      display: block;
+      color: var(--pink);
+      font-size: 24px;
+      margin-top: 5px;
+    }
+
+    .challenge {
+      display: flex;
+      gap: 10px;
+      max-width: 400px;
+      margin: auto;
+    }
+
+    .challenge input {
+      flex: 1;
+      border: 2px solid #ffd0e2;
+      border-radius: 14px;
+      padding: 14px;
+      outline: none;
+      text-align: center;
+      background: white;
+    }
+
+    .challenge input:focus {
+      border-color: var(--pink);
+    }
+
+    .btn {
+      border: none;
+      background: linear-gradient(135deg, var(--pink), #ff86b6);
+      color: white;
+      padding: 14px 22px;
+      border-radius: 14px;
+      cursor: pointer;
+      font-weight: 700;
+      box-shadow: 0 10px 25px rgba(255,95,158,.25);
+      transition: .25s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px) scale(1.02);
+    }
+
+    .error {
+      color: #d93469;
+      margin-top: 12px;
+      font-size: 14px;
+      min-height: 20px;
+    }
+
+    /* =========================
+       MAIN WEBSITE
+    ========================== */
+
+    #main {
+      display: none;
+      position: relative;
+      z-index: 1;
+    }
+
+    #main.show {
+      display: block;
+    }
+
+    header {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 50px 25px;
+      position: relative;
+    }
+
+    .hero {
+      max-width: 900px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 100px;
+      background: white;
+      color: var(--pink);
+      box-shadow: 0 10px 30px rgba(70,20,50,.08);
+      font-weight: 700;
+      margin-bottom: 25px;
+    }
+
+    .hero h1 {
+      font-family: 'Pacifico', cursive;
+      font-size: clamp(55px, 10vw, 110px);
+      color: var(--pink);
+      text-shadow: 5px 8px 0 #ffd7e8;
+      line-height: 1.05;
+    }
+
+    .hero h2 {
+      font-size: clamp(22px, 4vw, 38px);
+      margin: 20px 0;
+    }
+
+    .hero p {
+      max-width: 700px;
+      margin: auto;
+      line-height: 1.9;
+      color: #765667;
+    }
+
+    .scroll {
+      margin-top: 40px;
+      color: var(--pink);
+      font-weight: 700;
+      animation: bounce 2s infinite;
+    }
+
+    @keyframes bounce {
+      50% { transform: translateY(8px); }
+    }
+
+    /* =========================
+       NAV
+    ========================== */
+
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      padding: 12px;
+      background: rgba(255,248,251,.82);
+      backdrop-filter: blur(15px);
+      border-bottom: 1px solid rgba(255,150,190,.2);
+      overflow-x: auto;
+      white-space: nowrap;
+    }
+
+    .nav-inner {
+      width: max-content;
+      margin: auto;
+      display: flex;
+      gap: 8px;
+    }
+
+    nav button {
+      border: none;
+      background: white;
+      color: #815a6e;
+      padding: 9px 13px;
+      border-radius: 100px;
+      cursor: pointer;
+      transition: .2s;
+      font-size: 13px;
+    }
+
+    nav button:hover,
+    nav button.active {
+      background: var(--pink);
+      color: white;
+    }
+
+    /* =========================
+       PAGES
+    ========================== */
+
+    .page {
+      min-height: 100vh;
+      padding: 90px 20px;
+      display: flex;
+      align-items: center;
+    }
+
+    .container {
+      width: min(1050px, 100%);
+      margin: auto;
+    }
+
+    .page-card {
+      background: rgba(255,255,255,.8);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(255,255,255,.95);
+      border-radius: 35px;
+      padding: clamp(25px, 5vw, 60px);
+      box-shadow: var(--shadow);
+    }
+
+    .page-number {
+      color: var(--pink);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 15px;
+    }
+
+    .page h2 {
+      font-family: 'Pacifico', cursive;
+      color: var(--pink);
+      font-size: clamp(34px, 6vw, 58px);
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      font-size: 18px;
+      color: #956b80;
+      margin-bottom: 30px;
+      font-weight: 600;
+    }
+
+    .message {
+      line-height: 2;
+      color: #563b4a;
+      font-size: 16px;
+    }
+
+    .message p {
+      margin-bottom: 20px;
+    }
+
+    .quote {
+      margin: 30px 0;
+      padding: 25px;
+      border-left: 5px solid var(--pink);
+      background: linear-gradient(135deg, #fff1f7, #f5efff);
+      border-radius: 0 20px 20px 0;
+      color: #6c4b5e;
+      font-style: italic;
+      line-height: 1.8;
+    }
+
+    .quote strong {
+      display: block;
+      color: var(--pink);
+      margin-top: 10px;
+      font-style: normal;
+    }
+
+    .funny-box {
+      padding: 20px;
+      background: #fff4c9;
+      border-radius: 20px;
+      margin: 25px 0;
+      color: #765d28;
+      line-height: 1.8;
+    }
+
+    .adult-box {
+      padding: 22px;
+      background: linear-gradient(135deg,#ffe4ef,#f0e8ff);
+      border-radius: 22px;
+      margin: 25px 0;
+      line-height: 1.9;
+    }
+
+    /* =========================
+       BIODATA
+    ========================== */
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      overflow: hidden;
+      border-radius: 20px;
+      background: white;
+    }
+
+    th, td {
+      padding: 16px;
+      text-align: left;
+      border-bottom: 1px solid #f3dbe7;
+    }
+
+    th {
+      background: var(--pink);
+      color: white;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* =========================
+       MUSIC
+    ========================== */
+
+    .music-box {
+      margin-top: 30px;
+      border-radius: 25px;
+      overflow: hidden;
+      box-shadow: 0 15px 40px rgba(50,20,50,.12);
+      background: #111;
+    }
+
+    .music-box iframe {
+      width: 100%;
+      min-height: 350px;
+      border: 0;
+      display: block;
+    }
+
+    .music-note {
+      text-align: center;
+      margin-top: 15px;
+      color: #896276;
+      font-size: 14px;
+    }
+
+    /* =========================
+       LOVE METER
+    ========================== */
+
+    .meter {
+      height: 25px;
+      border-radius: 100px;
+      background: #ffe0ec;
+      overflow: hidden;
+      margin: 25px 0;
+    }
+
+    .meter span {
+      display: block;
+      height: 100%;
+      width: 100%;
+      background: linear-gradient(90deg,#ff5f9e,#9b7cff);
+      animation: pulse 2s infinite alternate;
+    }
+
+    @keyframes pulse {
+      from { filter: brightness(.95); }
+      to { filter: brightness(1.2); }
+    }
+
+    /* =========================
+       BUTTON NAVIGATION
+    ========================== */
+
+    .page-actions {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 40px;
+      flex-wrap: wrap;
+    }
+
+    .btn.secondary {
+      background: white;
+      color: var(--pink);
+      border: 2px solid #ffc4da;
+      box-shadow: none;
+    }
+
+    /* =========================
+       FOOTER
+    ========================== */
+
+    footer {
+      text-align: center;
+      padding: 60px 20px;
+      background: #3b2031;
+      color: white;
+    }
+
+    footer h3 {
+      font-family: 'Pacifico', cursive;
+      color: #ff91bd;
+      font-size: 35px;
+      margin-bottom: 10px;
+    }
+
+    footer p {
+      color: #eacddc;
+    }
+
+    /* =========================
+       RESPONSIVE
+    ========================== */
+
+    @media (max-width: 600px) {
+      .challenge {
+        flex-direction: column;
+      }
+
+      .page {
+        padding: 60px 15px;
+      }
+
+      .page-card {
+        border-radius: 25px;
+      }
+
+      .music-box iframe {
+        min-height: 230px;
+      }
+
+      th, td {
+        padding: 12px 10px;
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- FLOATING HEARTS -->
+  <div class="floating">
+    <div class="heart">♥</div>
+    <div class="heart">♡</div>
+    <div class="heart">♥</div>
+    <div class="heart">♡</div>
+    <div class="heart">♥</div>
+  </div>
+
+  <!-- =========================
+       OPENING CHALLENGE
+  ========================== -->
+
+  <section id="opening">
+    <div class="opening-card">
+
+      <div class="mini">A little secret website for someone special</div>
+
+      <h1>Hi, Bbee ♡</h1>
+
+      <h2>Are you ready to enter our little universe?</h2>
+
+      <p>
+        Website ini bukan sekadar kumpulan tulisan random.
+        Ini adalah little love letter yang dibuat dari hati,
+        khusus untuk satu manusia yang entah kenapa berhasil
+        membuat Nisa senyum sendiri cuma gara-gara satu chat.
+      </p>
+
+      <div class="date-box">
+        🔐 <b>OUR SECRET DATE</b>
+        <strong>09 / 05 / 2026</strong>
+      </div>
+
+      <p>
+        Challenge kecil dulu sebelum masuk...
+        <br>
+        <b>Masukkan tanggal jadian kita.</b>
+      </p>
+
+      <div class="challenge">
+        <input
+          id="dateInput"
+          type="text"
+          maxlength="8"
+          placeholder="DDMMYYYY"
+        >
+
+        <button class="btn" onclick="unlock()">
+          Unlock Our Story 💗
+        </button>
+      </div>
+
+      <div id="error" class="error"></div>
+
+      <p style="margin-top:25px;font-size:13px;">
+        Hint: tanggal yang bikin kalender punya alasan buat jadi lebih spesial.
+      </p>
+
+    </div>
+  </section>
+
+
+  <!-- =========================
+       MAIN
+  ========================== -->
+
+  <main id="main">
+
+    <header id="home">
+      <div class="hero">
+
+        <div class="badge">
+          💌 PRIVATE WEBSITE — NISA × BBEE
+        </div>
+
+        <h1>For My Bbee</h1>
+
+        <h2>Gregorius Alvaro ♡</h2>
+
+        <p>
+          Kalau dunia punya jutaan manusia, somehow Tuhan mempertemukan
+          aku dengan kamu. And honestly, that's one of my favorite plot
+          twists in life.
+          <br><br>
+          Selamat datang di tempat kecil yang isinya mostly tentang kamu,
+          sedikit tentang aku, dan terlalu banyak tentang betapa bucinnya
+          aku ketika menyebut nama <b>Bbee</b>.
+        </p>
+
+        <div class="scroll">
+          ↓ scroll pelan-pelan, jangan buru-buru ya ↓
+        </div>
+
+      </div>
+    </header>
+
+
+    <!-- NAVIGATION -->
+
+    <nav>
+      <div class="nav-inner">
+        <button onclick="goTo('home')">Home</button>
+        <button onclick="goTo('page1')">01</button>
+        <button onclick="goTo('page2')">02</button>
+        <button onclick="goTo('page3')">03</button>
+        <button onclick="goTo('page4')">04</button>
+        <button onclick="goTo('page5')">05</button>
+        <button onclick="goTo('page6')">06</button>
+        <button onclick="goTo('page7')">07</button>
+        <button onclick="goTo('page8')">🎵</button>
+        <button onclick="goTo('page9')">09</button>
+        <button onclick="goTo('page10')">10</button>
+        <button onclick="goTo('page11')">11</button>
+        <button onclick="goTo('page12')">12</button>
+        <button onclick="goTo('page13')">13</button>
+        <button onclick="goTo('page14')">14</button>
+        <button onclick="goTo('page15')">15</button>
+      </div>
+    </nav>
+
+
+    <!-- =========================
+         PAGE 1
+    ========================== -->
+
+    <section class="page" id="page1">
+      <div class="container">
+        <div class="page-card">
+
+          <div class="page-number">Page 01 — The Beginning</div>
+
+          <h2>How It Started 💗</h2>
+
+          <div class="subtitle">
+            "Plot twist: aku nggak nyangka bakal sesayang ini."
+          </div>
+
+          <div class="message">
+
+            <p>
+              Bbee, sometimes aku mikir, dari sekian banyak kemungkinan
+              yang bisa terjadi dalam hidup, kenapa akhirnya aku ketemu
+              sama kamu? Kenapa dari sekian banyak orang yang bisa datang,
+              justru kamu yang somehow berhasil masuk ke ruang paling
+              random di hidup aku?
+            </p>
+
+            <p>
+              And maybe I don't have a perfect answer.
+              Maybe love isn't always something that comes with a logical
+              explanation. Sometimes it simply happens. Seseorang datang,
+              ngobrol, bercanda, bikin nyaman, lalu tiba-tiba...
+              "Loh kok gue sayang?"
+            </p>
+
+            <p>
+              Kalau awalnya aku cuma melihat kamu sebagai seseorang yang
+              hadir dalam hidupku, sekarang rasanya beda. Ada bagian dari
+              hari-hariku yang terasa incomplete kalau nggak ada kabar
+              dari kamu.
+            </p>
+
+            <p>
+              Kamu mungkin nggak sadar, tapi hal-hal kecil tentang kamu
+              sering banget tinggal di kepala aku. Cara kamu ngomong,
+              cara kamu bercanda, cara kamu merespons sesuatu, bahkan
+              hal-hal kecil yang mungkin menurut kamu biasa aja.
+            </p>
+
+            <div class="funny-box">
+              😂 <b>Important scientific discovery:</b><br>
+              Nisa ketika belum kenal Bbee = normal human being.
+              <br>
+              Nisa setelah kenal Bbee = senyum-senyum sendiri sambil
+              lihat HP setiap beberapa menit.
+              <br><br>
+              Conclusion: Bbee is apparently a dangerous species.
+            </div>
+
+            <p>
+              But seriously, I'm grateful. Aku bersyukur pernah,
+              sedang, dan semoga terus bisa mengenal kamu lebih jauh.
+              Bukan hanya versi kamu yang lucu dan menyenangkan,
+              tapi juga versi kamu yang capek, bingung, takut,
+              marah, insecure, dan sedang nggak baik-baik saja.
+            </p>
+
+          </div>
+
+          <div class="page-actions">
+            <button class="btn" onclick="goTo('page2')">Next → 💕</button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================
+         PAGE 2
+    ========================== -->
+
+    <section class="page" id="page2">
+      <div class="container">
+        <div class="page-card">
+
+          <div class="page-number">Page 02 — Why You?</div>
+
+          <h2>Kenapa Harus Kamu?</h2>
+
+          <div class="subtitle">
+            "Out of everyone... somehow my heart picked you."
+          </div>
+
+          <div class="message">
+
+            <p>
+              Kalau ditanya kenapa aku suka kamu, jawabannya sebenarnya
+              complicated tapi juga simple. Complicated karena ada
+              banyak banget hal kecil yang membentuk rasa itu.
+              Simple karena pada akhirnya jawabannya cuma:
+              <b>karena kamu adalah kamu.</b>
+            </p>
+
+            <p>
+              Aku suka cara kamu hadir. Aku suka ketika kamu bisa bikin
+              suasana yang tadinya biasa menjadi sesuatu yang aku tunggu.
+              Aku suka percakapan random yang mungkin tidak punya tujuan,
+              tapi somehow jadi bagian favorit dari hari aku.
+            </p>
+
+            <p>
+              I don't need you to be perfect, Bbee.
+              Aku juga nggak mau kamu merasa harus selalu menjadi
+              versi terbaik setiap saat hanya supaya pantas dicintai.
+              You can be human around me.
+            </p>
+
+            <p>
+              Kamu boleh capek. Boleh bad mood. Boleh punya hari yang
+              berantakan. Boleh bilang "aku nggak baik-baik aja."
+              Karena cinta yang aku mau bukan cuma cinta ketika semuanya
+              mudah.
+            </p>
+
+            <p>
+              I want the real you.
+              The silly you.
+              The sleepy you.
+              The annoying you.
+              The clingy you.
+              The quiet you.
+              Bahkan versi kamu yang kadang bikin aku ingin
+              berkata, "Bbee, please jangan bikin aku gemes sampai
+              pengen cubit."
+            </p>
+
+            <div class="quote">
+              "Kasih itu sabar dan kasih itu murah hati."
+              <strong>— 1 Korintus 13:4, pengingat tentang kasih</strong>
+            </div>
+
+            <p>
+              Jadi kalau suatu hari kamu bertanya,
+              "Kenapa masih aku?"
+              I hope the answer will always be:
+              <b>"Because loving you is still one of my favorite choices."</b>
+            </p>
+
+          </div>
+
+          <div class="page-actions">
+            <button class="btn secondary" onclick="goTo('page1')">← Back</button>
+            <button class="btn" onclick="goTo('page3')">Next →</button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================
+         PAGE 3
+    ========================== -->
+
+    <section class="page" id="page3">
+      <div class="container">
+        <div class="page-card">
+
+          <div class="page-number">Page 03 — The Little Things</div>
+
+          <h2>Hal-Hal Kecil Tentang Kamu 🥹</h2>
+
+          <div class="subtitle">
+            "Yang kecil menurutmu, bisa jadi besar banget buat aku."
+          </div>
+
+          <div class="message">
+
+            <p>
+              Bbee, ternyata jatuh cinta bukan selalu tentang grand gesture.
+              Kadang justru tentang hal-hal kecil yang bahkan nggak kamu
+              sadari.
+            </p>
+
+            <p>
+              Tentang satu pesan sederhana.
+              Tentang "udah makan?"
+              Tentang "hati-hati."
+              Tentang cerita random yang sebenarnya nggak penting,
+              tapi aku tetap mau dengar.
+            </p>
+
+            <p>
+              I love those tiny moments.
+              Karena dari sana aku belajar bahwa affection doesn't always
+              have to be loud.
+            </p>
+
+            <p>
+              Kadang aku cuma ingin duduk dekat kamu, ngobrol nggak jelas,
+              ketawa karena sesuatu yang stupid, lalu pulang dengan
+              perasaan, "today was actually a good day."
+            </p>
+
+            <div class="funny-box">
+              🚨 <b>Public announcement:</b><br>
+              Kalau Bbee tiba-tiba bilang sesuatu yang cute,
+              Nisa berhak menyimpan kejadian tersebut di memory
+              selama minimal 7–10 tahun.
+              <br><br>
+              Tidak ada tombol delete.
+            </div>
+
+            <p>
+              So please never underestimate your little efforts.
+              Kamu mungkin merasa cuma melakukan sesuatu yang biasa,
+              tapi sometimes those ordinary things become extraordinary
+              memories for someone who loves you.
+            </p>
+
+            <p>
+              And if I don't always say it perfectly:
+              <b>thank you.</b>
+              Thank you for existing.
+              Thank you for being yourself.
+              Thank you for every little moment.
+            </p>
+
+          </div>
+
+          <div class="page-actions">
+            <button class="btn secondary" onclick="goTo('page2')">← Back</button>
+            <button class="btn" onclick="goTo('page4')">Next →</button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================
+         PAGE 4
+    ========================== -->
+
+    <section class="page" id="page4">
+      <div class="container">
+        <div class="page-card">
+
+          <div class="page-number">Page 04 — My Safe Place</div>
+
+          <h2>Kalau Dunia Lagi Berisik...</h2>
+
+          <div class="subtitle">
+            "Come here. You don't always have to be strong."
+          </div>
+
+          <div class="message">
+
+            <p>
+              Bbee, aku tahu hidup nggak selalu gampang.
+              Ada hari ketika semuanya terasa terlalu berat.
+              Ada hari ketika kamu mungkin merasa harus kuat sendirian.
+              Tapi aku ingin kamu tahu satu hal:
+              <b>you don't always have to do everything alone.</b>
+            </p>
+
+            <p>
+              Kalau kamu lelah, rest.
+              Kalau kamu takut, tell me.
+              Kalau kamu bingung, let's figure it out slowly.
+              Kalau kamu ingin diam, I'll sit beside you.
+            </p>
+
+            <p>
+              Aku nggak bisa menjanjikan bahwa aku selalu punya solusi.
+              Aku juga nggak bisa menjanjikan bahwa aku akan selalu
+              mengatakan hal yang sempurna.
+              But I can promise that I will try to listen.
+            </p>
+
+            <div class="quote">
+              "Jangan takut, sebab Aku menyertai engkau."
+              <strong>— Yesaya 41:10, pengingat bahwa kita tidak berjalan sendirian</strong>
+            </div>
+
+            <p>
+              Dan kalau suatu hari kamu merasa nggak cukup,
+              please remember:
+              your worth was never measured by productivity,
+              achievements, money, looks, or how much you can do
+              for other people.
+            </p>
+
+            <p>
+              You are valuable simply because you are you.
+              And for me, you are someone worth choosing,
+              worth understanding, worth praying for,
+              and worth loving.
+            </p>
+
+          </div>
+
+          <div class="page-actions">
+            <button class="btn secondary" onclick="goTo('page3')">← Back</button>
+            <button class="btn" onclick="goTo('page5')">Next →</button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================
+         PAGE 5
+    ========================== -->
+
+    <section class="page" id="page5">
+      <div class="container">
+        <div class="page-card">
+
+          <div class="page-number">Page 05 — My Favorite Person</div>
+
+          <h2>My Favorite Human 🤍</h2>
+
+          <div class="subtitle">
+            "Sorry, posisi favorite person kamu sudah penuh."
+          </div>
+
+          <div class="message">
+
+            <p>
+              Ada banyak orang baik di dunia ini.
+              Ada banyak orang menarik.
+              Ada banyak orang yang mungkin lebih pintar,
+              lebih lucu, lebih sukses, atau lebih sempurna.
+            </p>
+
+            <p>
+              But somehow, my heart keeps coming back to you.
+              That's what makes you special.
+            </p>
+
+            <p>
+              Aku nggak mencintai kamu karena kamu paling sempurna.
+              Aku mencintai kamu karena ketika bersamamu,
+              aku bisa merasa menjadi diriku sendiri.
+            </p>
+
+            <p>
+              I don't have to perform.
+              I don't have to pretend.
+              I don't have to be someone else.
+            </p>
+
+            <p>
+              And maybe that's one of the most beautiful things
+              about love:
+              menemukan seseorang yang membuat kita merasa
+              "I can breathe here."
+            </p>
+
+            <div class="funny-box">
+              🧠 Brain status:
+              <br>
+              10% mikirin masa depan.
+              <br>
+              20% mikirin kerjaan.
+              <br>
+              70% mikirin Bbee.
+              <br><br>
+              This calculation is scientifically questionable,
+              but emotionally accurate.
+            </div>
+
+            <p>
+              Kalau aku boleh meminta satu hal,
+              aku ingin kita tetap menjadi dua orang yang mau belajar.
+              Belajar komunikasi.
+              Belajar memahami.
+              Belajar meminta maaf.
+              Belajar memaafkan.
+              Belajar mencintai dengan cara yang lebih dewasa.
+            </p>
+
+          </div>
+
+          <div class="page-actions">
+            <button class="btn secondary" onclick="goTo('page4')">← Back</button>
+            <button class="btn" onclick="goTo('page6')">Next →</button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================
+         PAGE 6
+    ========================== -->
+
+    <section class="page" id="page6">
+      <div class="container">
+        <div class="page-card">
+
+          <div class="page-number">Page 06 — Growing Together</div>
+
+          <h2>Let's Grow Together 🌱</h2>
+
+          <div class="subtitle">
+            "Bukan cuma together forever, tapi together becoming better."
+          </div>
+
+          <div class="message">
+
+            <p>
+              Aku nggak mau hubungan kita hanya menjadi tempat untuk
+              mendapatkan rasa nyaman. I want it to be a place where
+              we grow.
+            </p>
+
+            <p>
+              Kita mungkin masih punya banyak hal yang harus dipelajari.
+              Cara memahami satu sama lain.
+              Cara menyampaikan perasaan.
+              Cara menghadapi konflik tanpa saling menghancurkan.
+              Cara tetap memilih satu sama lain ketika keadaan
+              nggak sesuai ekspektasi.
+            </p>
+
+            <p>
+              Because real love isn't just:
+              "I love you when you're easy to love."
+            </p>
+
+            <p>
+              Real love says:
+              "I love you, and I'm willing to learn how to love you better."
+            </p>
+
+            <div class="quote">
+              "Dua orang dapat berjalan bersama jika mereka sepakat
+              untuk berjalan dalam arah yang sama."
+              <strong>— Amos 3:3, reminder tentang keselarasan</strong>
+            </div>
+
+            <p>
+              Aku ingin kalau kita punya masalah, kita melawan masalahnya,
+              bukan melawan satu sama lain.
+            </p>
+
+            <p>
+              Kalau salah, kita belajar.
+              Kalau jatuh, kita bangun.
+              Kalau salah paham, kita bicara.
+              Kalau lelah, kita istirahat.
+              Kalau berhasil, kita rayakan.
+            </p>
+
+            <p>
+              Slowly, gently, together.
+            </p>
+
+          </div>
+
+          <div class="page-actions">
+            <button class="btn secondary" onclick="goTo('page5')">← Back</button>
+            <button class="btn" onclick="goTo('page7')">Next →</button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================
+         PAGE 7
+    ========================== -->
+
+    <section class="page" id="page7">
+      <div class="container">
+        <div class="page-card">
+
+          <div class="page-number">Page 07 — A Little Adult Love</div>
+
+          <h2>Love, But Make It Mature 🤍</h2>
+
+          <div class="subtitle">
+            "Bucin boleh, kehilangan akal jangan."
+          </div>
+
+          <div class="message">
+
+            <p>
+              Bbee, semakin dewasa aku semakin sadar bahwa cinta bukan
+              cuma butterflies, good morning texts, atau saling kangen.
+              Love also means responsibility.
+            </p>
+
+            <p>
+              It means respecting boundaries.
+              Respecting dreams.
+              Respecting personal space.
+              Respecting each other's time.
+              Dan yang paling penting, respect each other's dignity.
+            </p>
+
+            <div class="adult-box">
+              ❤️ <b>Adult reminder:</b><br>
+              Kita boleh romantis.
+              Boleh manja.
+              Boleh clingy.
+              Boleh flirting.
+              Boleh saling bikin deg-degan.
+              <br><br>
+              Tapi jangan lupa bahwa intimacy yang sehat selalu
+              dibangun dari trust, consent, respect, dan komunikasi.
+              Karena sayang itu bukan tentang memiliki seseorang,
+              tapi tentang menjaga seseorang tanpa membuatnya kehilangan
+              dirinya sendiri.
+            </div>
+
+            <p>
+              I want us to be the kind of couple that can laugh like
+              children, communicate like adults, and love each other
+              with intention.
+            </p>
+
+            <p>
+              Jadi yes, aku boleh bilang:
+              "Bbee, aku kangen."
+              "Bbee, sini."
+              "Bbee, peluk."
+              "Bbee, kamu lucu banget."
+            </p>
+
+            <p>
+              Tapi aku juga mau bisa bilang:
+              "Are you okay?"
+              "What do you need?"
+              "Do you want space?"
+              "How can I support you?"
+            </p>
+
+            <p>
+              Because that's the kind of love I want.
+              Soft but strong.
+              Romantic but responsible.
+              Playful but respectful.
+            </p>
+
+          </div>
+
+          <div class="page-actions">
+            <button class="btn secondary" onclick="goTo('page6')">← Back</button>
+            <button class="btn" onclick="goTo('page8')">Next → 🎵</button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================
+         PAGE 8 MUSIC
+    ========================== -->
+
+    <section class="page" id="page8">
+      <div class="container">
+        <div class="page-card">
+
+          <div class="page-number">Page 08 — Our Song</div>
+
+          <h2>Play This For Me 🎧</h2>
+
+          <div class="subtitle">
+            "Kalau kata-kata habis, biar lagu yang bicara."
+          </div>
+
+          <div class="message">
+
+            <p>
+              Sekarang berhenti sebentar.
+              Tarik napas.
+              Pakai earphone kalau ada.
+              And let this song play while you read the next part.
+            </p>
+
+            <p>
+              Anggap lagu ini seperti soundtrack kecil untuk cerita kita.
+              Bukan karena semua liriknya harus persis menggambarkan
+              hubungan kita, tapi karena sometimes music can say things
+              that our mouth doesn't know how to explain.
+            </p>
+
+          </div>
+
+          <div class="music-box">
+            <iframe
+              src="https://www.youtube.com/embed/tGv7CUutzqU?autoplay=1&rel=0&playsinline=1"
+              title="Our Song"
+              allow="autoplay; encrypted-media; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+
+          <div class="music-note">
+            🎶 Special song for Bbee — turn up the volume gently.
+          </div>
+
+          <div class="page-actions">
+            <button class="btn secondary" onclick="goTo('page7')">← Back</button>
+            <button class="btn" onclick="goTo('page9')">Continue → 💗</button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================
+         PAGE 9
+    ========================== -->
+
+    <section class="page" id="page9">
+      <div class="container">
+        <div class="page-card">
+
+          <div class="page-number">Page 09 — When I Miss You</div>
+
+          <h2>Kalau Aku Kangen...</h2>
+
+          <div class="subtitle">
+            "Kangen itu ternyata bisa jadi full-time job."
+          </div>
+
+          <div class="message">
+
+            <p>
+              Ada jenis rindu yang nggak heboh.
+              Nggak selalu membuat seseorang menangis atau menulis puisi.
+              Kadang rindu cuma berbentuk:
+              "Oh, aku ingin cerita ini ke Bbee."
+            </p>
+
+            <p>
+              Aku lihat sesuatu yang lucu → ingin kirim ke kamu.
+              Aku makan sesuatu yang enak → ingin cerita.
+              Aku dengar lagu → somehow kamu muncul di kepala.
+              Aku mengalami sesuatu → orang pertama yang ingin aku cari
+              adalah kamu.
+            </p>
+
+            <p>
+              That's how I know you have become part of my everyday life.
+            </p>
+
+            <div class="funny-box">
+              📱 Symptoms of missing Bbee:
+              <br>• buka chat tanpa alasan
+              <br>• lihat last seen / notification
+              <br>• senyum ketika nama muncul
+              <br>• membaca chat lama
+              <br>• akhirnya sadar: "oh... ternyata gue kangen."
+            </div>
+
+            <p>
+              Tapi aku nggak ingin rindu menjadi sesuatu yang membuat
+              kita lupa menjalani hidup masing-masing.
+              I want us to miss each other while still becoming
+              better individuals.
+            </p>
+
+            <p>
+              So whenever you miss me too,
+              just remember:
+              somewhere, there's a girl named Nisa who probably
+              misses you more than she's willing to admit.
+            </p>
+
+          </div>
+
+          <div class="page-actions">
+            <button class="btn secondary" onclick="goTo('page8')">← Back</button>
+            <button class="btn" onclick="goTo('page10')">Next →</button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================
+         PAGE 10
+    ========================== -->
+
+    <section class="page" id="page10">
+      <div class="container">
+        <div class="page-card">
+
+          <div class="page-number">Page 10 — Prayer</div>
+
+          <h2>Aku Mau Mendoakan Kamu 🙏🏻</h2>
+
+          <div class="subtitle">
+            "Because loving you also means praying for you."
+          </div>
+
+          <div class="message">
+
+            <p>
+              Bbee, salah satu hal paling tulus yang bisa aku lakukan
+              untuk seseorang adalah mendoakannya.
+            </p>
+
+            <p>
+              Aku berdoa semoga kamu selalu diberikan kesehatan,
+              hikmat dalam mengambil keputusan, kekuatan ketika hidup
+              terasa berat, dan hati yang tetap lembut meskipun dunia
+              kadang nggak lembut kepada kamu.
+            </p>
+
+            <p>
+              Aku berdoa agar langkahmu dijaga.
+              Impianmu diarahkan.
+              Pekerjaanmu diberkati.
+              Keluargamu diberikan kesehatan.
+              Dan ketika kamu harus memilih jalan yang sulit,
+              semoga Tuhan memberikanmu keberanian.
+            </p>
+
+            <div class="quote">
+              "Serahkanlah kekhawatiranmu kepada Tuhan,
+              karena Dia memelihara kamu."
+              <strong>— 1 Petrus 5:7, reminder untuk tidak memikul semuanya sendiri</strong>
+            </div>
+
+            <p>
+              And if someday we are facing something difficult together,
+              I hope we remember that we don't have to rely only on
+              our own strength.
+            </p>
+
+            <p>
+              We can pray.
+              We can wait.
+              We can talk.
+              We can try again.
+            </p>
+
+            <p>
+              May God guide both of us toward something that is good,
+              healthy, faithful, and full of purpose.
+            </p>
+
+          </div>
+
+          <div class="page-actions">
+            <button class="btn secondary" onclick="goTo('page9')">← Back</button>
+            <button class="btn" onclick="goTo('page11')">Next →</button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================
+         PAGE 11
+    ========================== -->
+
+    <section class="page" id="page11">
+      <div class="container">
+        <div class="page-card">
+
+          <div class="page-number">Page 11 — Our Tiny Data</div>
+
+          <h2>Biodata Duo Ini 📋</h2>
+
+          <div class="subtitle">
+            "Data resmi, walaupun kadar bucinnya tidak resmi."
+          </div>
+
+          <table>
+
+            <thead>
+              <tr>
+                <th>Category</th>
+                <th>Nisa</th>
+                <th>Gregorius Alvaro</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <td>Nickname</td>
+                <td>Nisa</td>
+                <td>Bbee</td>
+              </tr>
+
+              <tr>
+                <td>Relationship</td>
+                <td>Pacarnya Bbee 💗</td>
+                <td>Pacarnya Nisa 💗</td>
+              </tr>
+
+              <tr>
+                <td>Special Date</td>
+                <td colspan="2">09 / 05 / 2026</td>
+              </tr>
+
+              <tr>
+                <td>Current Status</td>
+                <td>In love</td>
+                <td>Probably loved even more</td>
+              </tr>
+
+              <tr>
+                <td>Favorite Activity</td>
+                <td>Thinking about Bbee</td>
+                <td>Being Bbee</td>
+              </tr>
+
+              <tr>
+                <td>Love Level</td>
+                <td>██████████ 100%</td>
+                <td>██████████ 100%</td>
+              </tr>
+            </tbody>
+
+          </table>
+
+          <div class="message" style="margin-top:30px;">
+
+            <p>
+              Data di atas mungkin nggak akan pernah masuk jurnal ilmiah,
+              tapi menurutku cukup valid karena datanya berasal dari
+              hati yang sedang dimabuk cinta.
+            </p>
+
+            <p>
+              Kalau suatu hari website ini dibuka lagi beberapa tahun
+              dari sekarang, I hope we can laugh at this page and say,
+              "Dulu kita ternyata sebucin itu ya?"
+            </p>
+
+          </div>
+
+          <div class="page-actions">
+            <button class="btn secondary" onclick="goTo('page10')">← Back</button>
+            <button class="btn" onclick="goTo('page12')">Next →</button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================
+         PAGE 12
+    ========================== -->
+
+    <section class="page" id="page12">
+      <div class="container">
+        <div class="page-card">
+
+          <div class="page-number">Page 12 — Love Reminder</div>
+
+          <h2>Kalau Nanti Kita Bertengkar...</h2>
+
+          <div class="subtitle">
+            "Please remember: you're my person, not my enemy."
+          </div>
+
+          <div class="message">
+
+            <p>
+              Kita mungkin akan bertengkar.
+              Kita mungkin punya pendapat berbeda.
+              Ada kemungkinan kita salah paham.
+              Ada kemungkinan salah satu dari kita mengatakan sesuatu
+              yang seharusnya tidak dikatakan.
+            </p>
+
+            <p>
+              And that's okay.
+              We are human.
+            </p>
+
+            <p>
+              Yang penting bukan apakah kita pernah bertengkar,
+              tapi bagaimana kita kembali menemukan jalan pulang
+              setelahnya.
+            </p>
+
+            <div class="quote">
+              "Hendaklah kita cepat mendengar, lambat berkata-kata,
+              dan lambat menjadi marah."
+              <strong>— Yakobus 1:19, reminder untuk komunikasi yang bijaksana</strong>
+            </div>
+
+            <p>
+              Kalau sedang marah, jangan gunakan kelemahan satu sama lain
+              sebagai senjata.
+              Jangan sengaja mengatakan sesuatu hanya untuk menyakiti.
+              Jangan membuat pasangan merasa harus menebak-nebak.
+            </p>
+
+            <p>
+              Talk to me.
+              Tell me what's wrong.
+              Tell me what hurt you.
+              Tell me what you need.
+            </p>
+
+            <p>
+              Karena aku lebih memilih percakapan yang sulit
+              daripada silent treatment yang panjang.
+            </p>
+
+            <p>
+              Let's choose repair over pride.
+              Let's choose understanding over winning.
+              Let's choose love over ego.
+            </p>
+
+          </div>
+
+          <div class="page-actions">
+            <button class="btn secondary" onclick="goTo('page11')">← Back</button>
+            <button class="btn" onclick="goTo('page13')">Next →</button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================
+         PAGE 13
+    ========================== -->
+
+    <section class="page" id="page13">
+      <div class="container">
+        <div class="page-card">
+
+          <div class="page-number">Page 13 — Future</div>
+
+          <h2>Maybe Someday... ✨</h2>
+
+          <div class="subtitle">
+            "No pressure. Just a little dream."
+          </div>
+
+          <div class="message">
+
+            <p>
+              Aku nggak tahu persis masa depan akan membawa kita ke mana.
+              Nobody really knows.
+            </p>
+
+            <p>
+              Tapi kalau suatu hari nanti kita melihat kembali
+              ke hari ini, aku ingin kita bangga dengan cara kita
+              menjalani semuanya.
+            </p>
+
+            <p>
+              Maybe someday we'll have more stories.
+              More places we've visited.
+              More stupid jokes.
+              More pictures.
+              More celebrations.
+              More challenges we've survived.
+            </p>
+
+            <p>
+              Maybe someday kita akan duduk bersama dan membicarakan
+              betapa randomnya awal perjalanan kita.
+            </p>
+
+            <p>
+              And maybe we'll laugh because the two people who started
+              this story were just two humans trying to figure things out.
+            </p>
+
+            <div class="quote">
+              "Untuk segala sesuatu ada masanya."
+              <strong>— Pengkhotbah 3:1, reminder untuk menikmati setiap musim kehidupan</strong>
+            </div>
+
+            <p>
+              So for now, let's not rush.
+              Let's enjoy today.
+              Let's appreciate what we have.
+              Let's grow.
+              Let's pray.
+              Let's love.
+            </p>
+
+            <p>
+              One day at a time.
+              One memory at a time.
+              One "I love you" at a time.
+            </p>
+
+          </div>
+
+          <div class="page-actions">
+            <button class="btn secondary" onclick="goTo('page12')">← Back</button>
+            <button class="btn" onclick="goTo('page14')">Next →</button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================
+         PAGE 14
+    ========================== -->
+
+    <section class="page" id="page14">
+      <div class="container">
+        <div class="page-card">
+
+          <div class="page-number">Page 14 — Love Meter</div>
+
+          <h2>How Much Do I Love You?</h2>
+
+          <div class="subtitle">
+            "Warning: meter mengalami overload."
+          </div>
+
+          <div class="message">
+
+            <p>
+              Mari kita coba menghitung kadar sayang Nisa kepada Bbee.
+              Tapi setelah dilakukan beberapa penelitian,
+              para ilmuwan menyerah.
+            </p>
+
+            <div class="meter">
+              <span></span>
+            </div>
+
+            <p style="text-align:center;">
+              <b>LOVE METER: 100% + ERROR 404: LIMIT NOT FOUND ❤️</b>
+            </p>
+
+            <p>
+              Aku sayang kamu ketika kamu lucu.
+              Aku sayang kamu ketika kamu serius.
+              Aku sayang kamu ketika kamu excited cerita sesuatu.
+              Aku sayang kamu ketika kamu sedang lelah.
+              Aku sayang kamu ketika kamu nggak tahu harus berkata apa.
+            </p>
+
+            <p>
+              Basically...
+              <b>aku sayang kamu dalam banyak versi.</b>
+            </p>
+
+            <div class="funny-box">
+              ⚠️ SYSTEM ERROR ⚠️
+              <br><br>
+              Attempting to calculate Nisa's love for Bbee...
+              <br>
+              Calculating...
+              <br>
+              Calculating...
+              <br>
+              <b>RESULT: TOO MUCH. PLEASE RESTART UNIVERSE.</b>
+            </div>
+
+            <p>
+              Kalau someday kamu merasa tidak dicintai,
+              buka lagi page ini.
+              Read it slowly.
+              And remember that someone once took the time
+              to build an entire little website just to tell you:
+            </p>
+
+            <p style="text-align:center;font-size:25px;color:var(--pink);">
+              <b>"You matter to me, Bbee."</b>
+            </p>
+
+          </div>
+
+          <div class="page-actions">
+            <button class="btn secondary" onclick="goTo('page13')">← Back</button>
+            <button class="btn" onclick="goTo('page15')">Final Page → 💌</button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================
+         PAGE 15
+    ========================== -->
+
+    <section class="page" id="page15">
+      <div class="container">
+        <div class="page-card">
+
+          <div class="page-number">Page 15 — The Last Letter</div>
+
+          <h2>Dear Bbee,</h2>
+
+          <div class="subtitle">
+            "This isn't goodbye. This is just the end of the website."
+          </div>
+
+          <div class="message">
+
+            <p>
+              Gregorius Alvaro,
+              my Bbee...
+            </p>
+
+            <p>
+              Kalau kamu sudah sampai di halaman terakhir,
+              berarti kamu berhasil melewati semua halaman yang
+              isinya mostly adalah isi kepala Nisa yang ternyata
+              penuh dengan kamu.
+            </p>
+
+            <p>
+              Aku nggak tahu apakah semua kata di website ini
+              cukup untuk menjelaskan perasaanku.
+              Probably not.
+              Karena ada beberapa perasaan yang terlalu besar
+              untuk dijelaskan hanya lewat tulisan.
+            </p>
+
+            <p>
+              But I hope you felt it.
+            </p>
+
+            <p>
+              Aku harap kamu merasakan bahwa setiap kata di sini
+              dibuat dengan tulus.
+              Bukan karena aku ingin membuat sesuatu yang terlihat
+              romantis saja, tapi karena aku ingin menyimpan satu
+              momen kecil dari perjalanan kita.
+            </p>
+
+            <p>
+              Hari ini, tanggal 12 Agustus 2026,
+              aku cuma ingin bilang:
+              <b>thank you for being part of my life.</b>
+            </p>
+
+            <p>
+              Thank you for every laugh.
+              Every conversation.
+              Every little moment.
+              Every memory.
+              Every time you made an ordinary day feel less ordinary.
+            </p>
+
+            <p>
+              Kalau nanti hidup membawa kita ke hari-hari yang sulit,
+              semoga kita nggak lupa bagaimana rasanya memilih
+              satu sama lain ketika semuanya masih terasa sederhana.
+            </p>
+
+            <p>
+              Kalau nanti kita bahagia,
+              semoga kita tidak lupa bersyukur.
+            </p>
+
+            <p>
+              Kalau nanti kita bertengkar,
+              semoga kita ingat untuk kembali bicara.
+            </p>
+
+            <p>
+              Kalau nanti kita jauh,
+              semoga kita tetap menemukan cara untuk merasa dekat.
+            </p>
+
+            <div class="quote">
+              "Kasih tidak berkesudahan."
+              <strong>— 1 Korintus 13, reminder untuk menjaga kasih dengan tulus</strong>
+            </div>
+
+            <p>
+              And Bbee...
+              if someday you forget how loved you are,
+              come back here.
+            </p>
+
+            <p>
+              Read this again.
+              Listen to the songs again.
+              Remember our date.
+              Remember that there was a girl named Nisa
+              who was crazy enough to make fifteen pages
+              just because she wanted her favorite person
+              to have something special.
+            </p>
+
+            <p>
+              I love you.
+              More than this website can explain.
+              More than one paragraph can contain.
+              More than one song can say.
+            </p>
+
+            <p style="font-size:22px;color:var(--pink);">
+              <b>
+                Happy us, Bbee. 🤍<br>
+                09.05.2026 — forever one of my favorite dates.
+              </b>
+            </p>
+
+            <p style="margin-top:35px;text-align:center;">
+              With all my love,<br>
+              <span style="font-family:'Pacifico';font-size:35px;color:var(--pink);">
+                Nisa ♡
+              </span>
+            </p>
+
+          </div>
+
+          <div class="music-box">
+            <iframe
+              src="https://www.youtube.com/embed/3eT464L1YRA?autoplay=1&rel=0&playsinline=1"
+              title="Our Special Song"
+              allow="autoplay; encrypted-media; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+
+          <div class="music-note">
+            🎵 One last song for my favorite person.
+          </div>
+
+          <div style="text-align:center;margin-top:35px;">
+            <button class="btn" onclick="goTo('home')">
+              ↺ Read From The Beginning
+            </button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer>
+
+      <h3>From Nisa to Bbee ♡</h3>
+
+      <p>
+        Made with love, too many feelings, and probably too much bucin.
+      </p>
+
+      <p style="margin-top:15px;">
+        09 / 05 / 2026 — Gregorius Alvaro × Nisa
+      </p>
+
+      <p style="margin-top:25px;font-size:13px;">
+        💗 Love • Faith • Laughter • Growth • Us 💗
+      </p>
+
+    </footer>
+
+  </main>
+
+
+  <!-- =========================
+       JAVASCRIPT
+  ========================== -->
+
+  <script>
+
+    const opening = document.getElementById("opening");
+    const main = document.getElementById("main");
+    const error = document.getElementById("error");
+
+    function unlock() {
+
+      const input = document.getElementById("dateInput").value
+        .replace(/\D/g, "");
+
+      if (input === "09052026") {
+
+        error.textContent = "Access granted. Welcome to our story. ❤️";
+
+        setTimeout(() => {
+
+          opening.classList.add("hidden");
+          main.classList.add("show");
+
+          document.body.style.overflow = "auto";
+
+          setTimeout(() => {
+            document.getElementById("home")
+              .scrollIntoView({
+                behavior: "smooth"
+              });
+          }, 500);
+
+        }, 700);
+
+      } else {
+
+        error.textContent =
+          "Hmm... tanggalnya salah 😭 Coba ingat lagi tanggal jadian kita.";
+
+      }
+    }
+
+
+    document
+      .getElementById("dateInput")
+      .addEventListener("keydown", function(event) {
+
+        if (event.key === "Enter") {
+          unlock();
+        }
+
+      });
+
+
+    function goTo(id) {
+
+      const element = document.getElementById(id);
+
+      if (element) {
+
+        element.scrollIntoView({
+          behavior: "smooth",
+          block: "start"
+        });
+
+      }
+
+    }
+
+
+    // Highlight navigation according to current section
+
+    const sections = document.querySelectorAll(".page, #home");
+    const navButtons = document.querySelectorAll("nav button");
+
+    const observer = new IntersectionObserver(
+
+      entries => {
+
+        entries.forEach(entry => {
+
+          if (entry.isIntersecting) {
+
+            const id = entry.target.id;
+
+            navButtons.forEach(button => {
+              button.classList.remove("active");
+            });
+
+            const activeButton =
+              [...navButtons].find(button =>
+                button.getAttribute("onclick")?.includes(id)
+              );
+
+            if (activeButton) {
+              activeButton.classList.add("active");
+            }
+
+          }
+
+        });
+
+      },
+
+      {
+        threshold: 0.45
+      }
+
+    );
+
+    sections.forEach(section => {
+      observer.observe(section);
+    });
+
+
+    // Allow Enter after challenge
+
+    document.body.style.overflow = "hidden";
+
+  </script>
+
+</body>
+</html>
